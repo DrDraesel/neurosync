@@ -3,8 +3,10 @@
 Everything here is a fake SensorInfo / EEGChannelInfo described by the SDK's own
 enumerations; nothing in this file is emitted by a live headset.
 """
+import os
 import unittest
 from types import SimpleNamespace
+from unittest import mock
 
 from neurosdk.cmn_types import (EEGChannelId, EEGChannelMode, EEGChannelType,
                                 SensorFamily, SensorGain, SensorSamplingFrequency)
@@ -212,6 +214,20 @@ class DeviceCatalogueTests(unittest.TestCase):
         self.assertTrue(all(param.ChResistUse))
         with self.assertRaises(ValueError):
             devices.brainbit2_amplifier_param(None, 0)
+
+    def test_dragon_fs_opt_in_for_full_rate(self):
+        saved = os.environ.pop(devices.DRAGON_FS_ENV, None)
+        try:
+            self.assertEqual(devices.dragon_fs(), 250)
+            for value, expected in (('250', 250), ('500', 500), ('1000', 1000), (' 1000 ', 1000)):
+                with mock.patch.dict(os.environ, {devices.DRAGON_FS_ENV: value}):
+                    self.assertEqual(devices.dragon_fs(), expected)
+            for bad in ('144', 'fast', '1001', ''):
+                with mock.patch.dict(os.environ, {devices.DRAGON_FS_ENV: bad}):
+                    self.assertEqual(devices.dragon_fs(), 250)
+        finally:
+            if saved is not None:
+                os.environ[devices.DRAGON_FS_ENV] = saved
 
 
 if __name__ == '__main__':

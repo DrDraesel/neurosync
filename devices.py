@@ -36,6 +36,7 @@ Honesty notes
   classifier. Positions used for the head map are schematic (see topomap.py).
 """
 import math
+import os
 from dataclasses import dataclass, field
 
 from neurosdk.cmn_types import (EEGChannelMode, EEGChannelType, EEGChannelId,
@@ -108,6 +109,27 @@ FS_TO_FREQUENCY = {
     for value in SUPPORTED_FS
 }
 FREQUENCY_NAMES = {FS_TO_FREQUENCY[value].name: value for value in SUPPORTED_FS}
+
+DRAGON_FS_ENV = 'NEUROSYNC_DRAGON_FS'
+
+
+def dragon_fs():
+    """Dragon sampling rate: 250 Hz default, 500/1000 Hz opt-in via env.
+
+    The Dragon amplifier accepts 250/500/1000 Hz; the analysis layer is fs-aware
+    (see eeg_analysis._parameters), so the cap is the BLE link, not the maths.
+    Set ``NEUROSYNC_DRAGON_FS=1000`` before launching to run at full rate.
+    Invalid values fall back to the 250 Hz default instead of raising.
+    """
+    raw = str(os.environ.get(DRAGON_FS_ENV, '')).strip()
+    if raw:
+        try:
+            value = int(raw)
+        except ValueError:
+            return DEFAULT_FS
+        if value in SUPPORTED_FS:
+            return value
+    return DEFAULT_FS
 
 
 def channel_name(channel_id):
@@ -212,7 +234,7 @@ DRAGON = DeviceSpec(
     families=(SensorFamily.LENeuroEEG,),
     transport='neuroeeg',
     channels=DRAGON_DOCUMENTED_EEG_CHANNELS,
-    fs=DEFAULT_FS,
+    fs=dragon_fs(),
     resistance=True,
     needs_amplifier_setup=True,
     notes='Amplifier parameters (Frequency, ChannelGain, ChannelMode) are written '
