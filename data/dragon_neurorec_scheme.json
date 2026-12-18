@@ -1,0 +1,458 @@
+{
+ "source": {
+  "product": "BrainBit NeuroREC 3.1 (Neurotech EEGPro assets)",
+  "DragonEEG24.xml": "a28a1f256f6d83d36e93c2527ace44483a60ce34a79d340a05248366e6d4f2c6",
+  "MapPointChannel.xml": "f618731dd3b6f30b9573c3a6805a28fb881a745c011e40fd5eb74b4fbeb85db4",
+  "imported_at": "2026-12-18T16:14:09+00:00"
+ },
+ "channels": [
+  {
+   "number": 0,
+   "label": "O1",
+   "overlay_id": 4,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 1,
+   "label": "P3",
+   "overlay_id": 19,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 2,
+   "label": "C3",
+   "overlay_id": 20,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 3,
+   "label": "F3",
+   "overlay_id": 21,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 4,
+   "label": "Fp1",
+   "overlay_id": 22,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 5,
+   "label": "T5",
+   "overlay_id": 23,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 6,
+   "label": "T3",
+   "overlay_id": 6,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 7,
+   "label": "F7",
+   "overlay_id": 24,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 8,
+   "label": "O2",
+   "overlay_id": 5,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 9,
+   "label": "P4",
+   "overlay_id": 30,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 10,
+   "label": "C4",
+   "overlay_id": 29,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 11,
+   "label": "F4",
+   "overlay_id": 28,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 12,
+   "label": "Fp2",
+   "overlay_id": 27,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 13,
+   "label": "T6",
+   "overlay_id": 26,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 14,
+   "label": "T4",
+   "overlay_id": 7,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 15,
+   "label": "F8",
+   "overlay_id": 25,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 16,
+   "label": "D1",
+   "overlay_id": 31,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 17,
+   "label": "D2",
+   "overlay_id": 32,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 18,
+   "label": "D3",
+   "overlay_id": 38,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 19,
+   "label": "Oz",
+   "overlay_id": 33,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 20,
+   "label": "Pz",
+   "overlay_id": 34,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 21,
+   "label": "Cz",
+   "overlay_id": 35,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 22,
+   "label": "Fz",
+   "overlay_id": 36,
+   "fd": 500,
+   "signal_number": 0
+  },
+  {
+   "number": 23,
+   "label": "Fpz",
+   "overlay_id": 37,
+   "fd": 500,
+   "signal_number": 0
+  }
+ ],
+ "hardware_order": [
+  "O1",
+  "P3",
+  "C3",
+  "F3",
+  "Fp1",
+  "T5",
+  "T3",
+  "F7",
+  "O2",
+  "P4",
+  "C4",
+  "F4",
+  "Fp2",
+  "T6",
+  "T4",
+  "F8",
+  "D1",
+  "D2",
+  "D3",
+  "Oz",
+  "Pz",
+  "Cz",
+  "Fz",
+  "Fpz"
+ ],
+ "scalp_order": [
+  "O1",
+  "P3",
+  "C3",
+  "F3",
+  "Fp1",
+  "T5",
+  "T3",
+  "F7",
+  "O2",
+  "P4",
+  "C4",
+  "F4",
+  "Fp2",
+  "T6",
+  "T4",
+  "F8",
+  "Oz",
+  "Pz",
+  "Cz",
+  "Fz",
+  "Fpz"
+ ],
+ "aux_order": [
+  "D1",
+  "D2",
+  "D3"
+ ],
+ "resist_channels": [
+  {
+   "label": "O1",
+   "overlay_id": 4
+  },
+  {
+   "label": "O2",
+   "overlay_id": 5
+  },
+  {
+   "label": "T3",
+   "overlay_id": 6
+  },
+  {
+   "label": "T4",
+   "overlay_id": 7
+  },
+  {
+   "label": "P3",
+   "overlay_id": 19
+  },
+  {
+   "label": "C3",
+   "overlay_id": 20
+  },
+  {
+   "label": "F3",
+   "overlay_id": 21
+  },
+  {
+   "label": "Fp1",
+   "overlay_id": 22
+  },
+  {
+   "label": "T5",
+   "overlay_id": 23
+  },
+  {
+   "label": "F7",
+   "overlay_id": 24
+  },
+  {
+   "label": "F8",
+   "overlay_id": 25
+  },
+  {
+   "label": "T6",
+   "overlay_id": 26
+  },
+  {
+   "label": "Fp2",
+   "overlay_id": 27
+  },
+  {
+   "label": "F4",
+   "overlay_id": 28
+  },
+  {
+   "label": "C4",
+   "overlay_id": 29
+  },
+  {
+   "label": "P4",
+   "overlay_id": 30
+  },
+  {
+   "label": "D1",
+   "overlay_id": 31
+  },
+  {
+   "label": "D2",
+   "overlay_id": 32
+  },
+  {
+   "label": "Oz",
+   "overlay_id": 33
+  },
+  {
+   "label": "Pz",
+   "overlay_id": 34
+  },
+  {
+   "label": "Cz",
+   "overlay_id": 35
+  },
+  {
+   "label": "Fz",
+   "overlay_id": 36
+  },
+  {
+   "label": "Fpz",
+   "overlay_id": 37
+  },
+  {
+   "label": "D3",
+   "overlay_id": 38
+  },
+  {
+   "label": "A1",
+   "overlay_id": 39
+  },
+  {
+   "label": "A2",
+   "overlay_id": 40
+  },
+  {
+   "label": "Ref",
+   "overlay_id": 41
+  },
+  {
+   "label": "Bias",
+   "overlay_id": 43
+  }
+ ],
+ "positions": {
+  "scheme_id": "0",
+  "image_width": 515,
+  "image_height": 647,
+  "matched": 26,
+  "points": {
+   "O1": {
+    "left": 130,
+    "top": 420
+   },
+   "P3": {
+    "left": 130,
+    "top": 315
+   },
+   "C3": {
+    "left": 130,
+    "top": 220
+   },
+   "F3": {
+    "left": 130,
+    "top": 125
+   },
+   "Fp1": {
+    "left": 130,
+    "top": 35
+   },
+   "T5": {
+    "left": 30,
+    "top": 320
+   },
+   "T3": {
+    "left": 30,
+    "top": 220
+   },
+   "F7": {
+    "left": 30,
+    "top": 120
+   },
+   "F8": {
+    "left": 430,
+    "top": 120
+   },
+   "T4": {
+    "left": 430,
+    "top": 220
+   },
+   "T6": {
+    "left": 430,
+    "top": 320
+   },
+   "Fp2": {
+    "left": 338,
+    "top": 35
+   },
+   "F4": {
+    "left": 338,
+    "top": 125
+   },
+   "C4": {
+    "left": 338,
+    "top": 220
+   },
+   "P4": {
+    "left": 338,
+    "top": 315
+   },
+   "O2": {
+    "left": 338,
+    "top": 420
+   },
+   "Oz": {
+    "left": 250,
+    "top": 580
+   },
+   "Pz": {
+    "left": 250,
+    "top": 445
+   },
+   "Cz": {
+    "left": 250,
+    "top": 317
+   },
+   "Fz": {
+    "left": 250,
+    "top": 185
+   },
+   "Fpz": {
+    "left": 250,
+    "top": 55
+   },
+   "A1": {
+    "left": 10,
+    "top": 65
+   },
+   "A2": {
+    "left": 450,
+    "top": 65
+   },
+   "D1": {
+    "left": 5,
+    "top": 15
+   },
+   "D2": {
+    "left": 50,
+    "top": 15
+   },
+   "D3": {
+    "left": 95,
+    "top": 15
+   }
+  }
+ }
+}

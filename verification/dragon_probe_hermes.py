@@ -38,10 +38,14 @@ def scan(seconds=12):
 
 
 def describe(info):
+    # pyneurosdk2 SensorInfo exposes the family as ``SensFamily`` (the
+    # ``SensorFamily`` attribute does not exist on it; reading that name with a
+    # getattr default returned None and made every Dragon look like "no device").
+    family = getattr(info, "SensFamily", None)
     row = {
         "name": getattr(info, "Name", None),
         "address": str(getattr(info, "Address", "") or ""),
-        "family": devices.family_name(getattr(info, "SensorFamily", None)),
+        "family": devices.family_name(family),
         "rssi": getattr(info, "RSSI", None),
         "serial": getattr(info, "SerialNumber", None),
         "pairing_required": bool(getattr(info, "PairingRequired", False)),
@@ -59,7 +63,7 @@ def main():
     OUT["found"] = [describe(i) for i in found.values()]
     print("devices found:", json.dumps(OUT["found"], indent=2), flush=True)
     dragon = [(a, i) for a, i in found.items()
-              if getattr(i, "SensorFamily", None) == SensorFamily.LENeuroEEG]
+              if getattr(i, "SensFamily", None) == SensorFamily.LENeuroEEG]
     if not dragon:
         OUT["result"] = "no DragonEEG advertising"
         print(json.dumps(OUT, indent=2))
